@@ -1,0 +1,55 @@
+# ─── Python ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+*.tar.gz
+
+# ─── Virtual Environments ────────────────────────────────
+.venv/
+venv/
+env/
+.conda/
+
+# ─── IDE / Editors ───────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# ─── Node / Frontend ────────────────────────────────────
+node_modules/
+frontend/dist/
+
+# ─── AMS Específicos ────────────────────────────────────
+backend/ams/static/
+backend/dist/
+test-wheel/
+*.db
+*.sqlite3
+ams.config.yaml
+
+# ─── Logs ────────────────────────────────────────────────
+logs/
+*.log
+
+# ─── Secrets & Credentials ──────────────────────────────
+.ams_key
+*.pem
+*.key
+credentials/
+
+# ─── Documentos de Desarrollo (internos) ────────────────
+DEV_GUIDE.md
+documentacion/
+capturas/
